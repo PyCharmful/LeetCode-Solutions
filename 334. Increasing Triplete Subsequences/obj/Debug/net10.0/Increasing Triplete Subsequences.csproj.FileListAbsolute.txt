@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\bin\Debug\net10.0\Increasing Triplete Subsequences.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\bin\Debug\net10.0\Increasing Triplete Subsequences.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\bin\Debug\net10.0\Increasing Triplete Subsequences.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\bin\Debug\net10.0\Increasing Triplete Subsequences.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\bin\Debug\net10.0\Increasing Triplete Subsequences.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\bin\Debug\net10.0\Increasing Triplete Subsequences.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasing Triplete Subsequences.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasing Triplete Subsequences.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasing Triplete Subsequences.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasing Triplete Subsequences.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasing Triplete Subsequences.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\refint\Increasing Triplete Subsequences.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasing Triplete Subsequences.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasing Triplete Subsequences.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\ref\Increasing Triplete Subsequences.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\334. Increasing Triplete Subsequences\obj\Debug\net10.0\Increasi.9B72969F.Up2Date

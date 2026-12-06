@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\bin\Debug\net10.0\IndexOccurence.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\bin\Debug\net10.0\IndexOccurence.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\bin\Debug\net10.0\IndexOccurence.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\bin\Debug\net10.0\IndexOccurence.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\bin\Debug\net10.0\IndexOccurence.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\bin\Debug\net10.0\IndexOccurence.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOccurence.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOccurence.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOccurence.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOccurence.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOccurence.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\refint\IndexOccurence.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOccurence.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOccurence.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\ref\IndexOccurence.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\28. Find the Index of the First Occurrence in a String\obj\Debug\net10.0\IndexOcc.C31E3821.Up2Date

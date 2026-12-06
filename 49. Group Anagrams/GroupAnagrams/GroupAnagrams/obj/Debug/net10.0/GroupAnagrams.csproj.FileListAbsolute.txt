@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\bin\Debug\net10.0\GroupAnagrams.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\bin\Debug\net10.0\GroupAnagrams.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\bin\Debug\net10.0\GroupAnagrams.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\bin\Debug\net10.0\GroupAnagrams.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\bin\Debug\net10.0\GroupAnagrams.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAnagrams.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAnagrams.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAnagrams.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAnagrams.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAnagrams.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\refint\GroupAnagrams.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAnagrams.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAnagrams.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\ref\GroupAnagrams.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\obj\Debug\net10.0\GroupAna.47622C06.Up2Date
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\49. Group Anagrams\GroupAnagrams\GroupAnagrams\bin\Debug\net10.0\GroupAnagrams.runtimeconfig.dev.json

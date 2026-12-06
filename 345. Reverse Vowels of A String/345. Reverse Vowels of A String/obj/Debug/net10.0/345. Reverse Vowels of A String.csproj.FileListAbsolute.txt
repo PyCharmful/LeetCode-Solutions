@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\bin\Debug\net10.0\345. Reverse Vowels of A String.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\bin\Debug\net10.0\345. Reverse Vowels of A String.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\bin\Debug\net10.0\345. Reverse Vowels of A String.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\bin\Debug\net10.0\345. Reverse Vowels of A String.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\bin\Debug\net10.0\345. Reverse Vowels of A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\bin\Debug\net10.0\345. Reverse Vowels of A String.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Reverse Vowels of A String.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Reverse Vowels of A String.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Reverse Vowels of A String.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Reverse Vowels of A String.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Reverse Vowels of A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\refint\345. Reverse Vowels of A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Reverse Vowels of A String.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Reverse Vowels of A String.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\ref\345. Reverse Vowels of A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\345. Reverse Vowels of A String\345. Reverse Vowels of A String\obj\Debug\net10.0\345. Rev.E7397A46.Up2Date

@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\bin\Debug\net10.0\151. Reverse Words in A String.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\bin\Debug\net10.0\151. Reverse Words in A String.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\bin\Debug\net10.0\151. Reverse Words in A String.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\bin\Debug\net10.0\151. Reverse Words in A String.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\bin\Debug\net10.0\151. Reverse Words in A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\bin\Debug\net10.0\151. Reverse Words in A String.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Reverse Words in A String.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Reverse Words in A String.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Reverse Words in A String.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Reverse Words in A String.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Reverse Words in A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\refint\151. Reverse Words in A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Reverse Words in A String.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Reverse Words in A String.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\ref\151. Reverse Words in A String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\151. Reverse Words in A String\151. Reverse Words in A String\obj\Debug\net10.0\151. Rev.B467AC38.Up2Date

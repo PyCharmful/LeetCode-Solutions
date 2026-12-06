@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\bin\Debug\net10.0\3Sum.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\bin\Debug\net10.0\3Sum.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\bin\Debug\net10.0\3Sum.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\bin\Debug\net10.0\3Sum.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\bin\Debug\net10.0\3Sum.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\bin\Debug\net10.0\3Sum.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\refint\3Sum.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\ref\3Sum.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\15. 3Sum\3Sum\3Sum\obj\Debug\net10.0\3Sum.csproj.Up2Date

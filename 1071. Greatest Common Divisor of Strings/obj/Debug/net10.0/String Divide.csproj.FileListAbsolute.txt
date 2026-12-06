@@ -1,0 +1,16 @@
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String Divide.GeneratedMSBuildEditorConfig.editorconfig
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String Divide.AssemblyInfoInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String Divide.AssemblyInfo.cs
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String Divide.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\bin\Debug\net10.0\String Divide.exe
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\bin\Debug\net10.0\String Divide.deps.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\bin\Debug\net10.0\String Divide.runtimeconfig.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\bin\Debug\net10.0\String Divide.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\bin\Debug\net10.0\String Divide.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\bin\Debug\net10.0\String Divide.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String Divide.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\refint\String Divide.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String Divide.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String Divide.genruntimeconfig.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\ref\String Divide.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1071. Greatest Common Divisor of Strings\obj\Debug\net10.0\String D.9F4AAAA0.Up2Date

@@ -1,0 +1,15 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\bin\Debug\net10.0\Zigzag.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\bin\Debug\net10.0\Zigzag.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\bin\Debug\net10.0\Zigzag.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\bin\Debug\net10.0\Zigzag.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\bin\Debug\net10.0\Zigzag.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\refint\Zigzag.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\ref\Zigzag.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\6. Zigzag conversion\Zigzag\Zigzag\obj\Debug\net10.0\Zigzag.csproj.Up2Date

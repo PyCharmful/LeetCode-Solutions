@@ -1,0 +1,16 @@
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\bin\Debug\net10.0\443. String Compression.exe
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\bin\Debug\net10.0\443. String Compression.deps.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\bin\Debug\net10.0\443. String Compression.runtimeconfig.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\bin\Debug\net10.0\443. String Compression.runtimeconfig.dev.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\bin\Debug\net10.0\443. String Compression.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\bin\Debug\net10.0\443. String Compression.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. String Compression.GeneratedMSBuildEditorConfig.editorconfig
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. String Compression.AssemblyInfoInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. String Compression.AssemblyInfo.cs
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. String Compression.csproj.CoreCompileInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. String Compression.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\refint\443. String Compression.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. String Compression.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. String Compression.genruntimeconfig.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\ref\443. String Compression.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\443. String Compression\obj\Debug\net10.0\443. Str.1413FD7B.Up2Date

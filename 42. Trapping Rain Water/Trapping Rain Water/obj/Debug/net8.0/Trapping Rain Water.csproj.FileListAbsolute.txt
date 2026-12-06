@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\bin\Debug\net8.0\Trapping Rain Water.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\bin\Debug\net8.0\Trapping Rain Water.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\bin\Debug\net8.0\Trapping Rain Water.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\bin\Debug\net8.0\Trapping Rain Water.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\bin\Debug\net8.0\Trapping Rain Water.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\bin\Debug\net8.0\Trapping Rain Water.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping Rain Water.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping Rain Water.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping Rain Water.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping Rain Water.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping Rain Water.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\refint\Trapping Rain Water.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping Rain Water.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping Rain Water.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\ref\Trapping Rain Water.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\42. Trapping Rain Water\Trapping Rain Water\obj\Debug\net8.0\Trapping.3A6172C4.Up2Date

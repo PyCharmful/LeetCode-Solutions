@@ -1,0 +1,16 @@
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\bin\Debug\net10.0\4Sum.exe
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\bin\Debug\net10.0\4Sum.deps.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\bin\Debug\net10.0\4Sum.runtimeconfig.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\bin\Debug\net10.0\4Sum.runtimeconfig.dev.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\bin\Debug\net10.0\4Sum.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\bin\Debug\net10.0\4Sum.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.GeneratedMSBuildEditorConfig.editorconfig
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.AssemblyInfoInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.AssemblyInfo.cs
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.csproj.CoreCompileInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\refint\4Sum.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.genruntimeconfig.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\ref\4Sum.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\18. 4Sum\obj\Debug\net10.0\4Sum.csproj.Up2Date

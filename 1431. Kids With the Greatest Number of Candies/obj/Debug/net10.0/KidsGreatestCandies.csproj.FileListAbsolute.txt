@@ -1,0 +1,16 @@
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\bin\Debug\net10.0\KidsGreatestCandies.exe
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\bin\Debug\net10.0\KidsGreatestCandies.deps.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\bin\Debug\net10.0\KidsGreatestCandies.runtimeconfig.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\bin\Debug\net10.0\KidsGreatestCandies.runtimeconfig.dev.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\bin\Debug\net10.0\KidsGreatestCandies.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\bin\Debug\net10.0\KidsGreatestCandies.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGreatestCandies.GeneratedMSBuildEditorConfig.editorconfig
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGreatestCandies.AssemblyInfoInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGreatestCandies.AssemblyInfo.cs
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGreatestCandies.csproj.CoreCompileInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGreatestCandies.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\refint\KidsGreatestCandies.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGreatestCandies.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGreatestCandies.genruntimeconfig.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\ref\KidsGreatestCandies.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode\1431. Kids With the Greatest Number of Candies\obj\Debug\net10.0\KidsGrea.28CA200F.Up2Date

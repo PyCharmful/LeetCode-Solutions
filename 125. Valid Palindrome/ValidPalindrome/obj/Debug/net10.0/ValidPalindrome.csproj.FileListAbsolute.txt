@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\bin\Debug\net10.0\ValidPalindrome.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\bin\Debug\net10.0\ValidPalindrome.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\bin\Debug\net10.0\ValidPalindrome.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\bin\Debug\net10.0\ValidPalindrome.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\bin\Debug\net10.0\ValidPalindrome.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\bin\Debug\net10.0\ValidPalindrome.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPalindrome.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPalindrome.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPalindrome.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPalindrome.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPalindrome.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\refint\ValidPalindrome.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPalindrome.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPalindrome.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ref\ValidPalindrome.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\125. Valid Palindrome\ValidPalindrome\ValidPalindrome\obj\Debug\net10.0\ValidPal.4CF01662.Up2Date

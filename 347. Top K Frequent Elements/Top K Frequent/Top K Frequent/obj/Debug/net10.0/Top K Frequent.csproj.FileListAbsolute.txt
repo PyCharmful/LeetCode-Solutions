@@ -1,0 +1,16 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\bin\Debug\net10.0\Top K Frequent.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\bin\Debug\net10.0\Top K Frequent.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\bin\Debug\net10.0\Top K Frequent.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\bin\Debug\net10.0\Top K Frequent.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\bin\Debug\net10.0\Top K Frequent.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Frequent.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Frequent.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Frequent.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Frequent.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Frequent.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\refint\Top K Frequent.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Frequent.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Frequent.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\ref\Top K Frequent.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\obj\Debug\net10.0\Top K Fr.82991C0B.Up2Date
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\347. Top K Frequent Elements\Top K Frequent\Top K Frequent\bin\Debug\net10.0\Top K Frequent.runtimeconfig.dev.json

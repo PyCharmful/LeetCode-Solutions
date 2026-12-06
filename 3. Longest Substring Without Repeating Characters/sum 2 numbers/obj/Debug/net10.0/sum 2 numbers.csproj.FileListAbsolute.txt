@@ -1,0 +1,15 @@
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 numbers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 numbers.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 numbers.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 numbers.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\bin\Debug\net10.0\sum 2 numbers.exe
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\bin\Debug\net10.0\sum 2 numbers.deps.json
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\bin\Debug\net10.0\sum 2 numbers.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\bin\Debug\net10.0\sum 2 numbers.dll
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\bin\Debug\net10.0\sum 2 numbers.pdb
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 numbers.dll
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\refint\sum 2 numbers.dll
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 numbers.pdb
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 numbers.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\ref\sum 2 numbers.dll
+D:\Программирование\ОБУЧЕНИЕ\С#\sum 2 numbers\sum 2 numbers\obj\Debug\net10.0\sum 2 nu.6EAF5BF3.Up2Date

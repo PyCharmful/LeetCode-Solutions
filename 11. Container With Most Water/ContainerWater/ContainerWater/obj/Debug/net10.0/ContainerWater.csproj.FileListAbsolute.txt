@@ -1,0 +1,15 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\bin\Debug\net10.0\ContainerWater.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\bin\Debug\net10.0\ContainerWater.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\bin\Debug\net10.0\ContainerWater.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\bin\Debug\net10.0\ContainerWater.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\bin\Debug\net10.0\ContainerWater.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ContainerWater.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ContainerWater.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ContainerWater.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ContainerWater.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ContainerWater.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\refint\ContainerWater.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ContainerWater.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ContainerWater.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\ref\ContainerWater.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode\11. Container With Most Water\ContainerWater\ContainerWater\obj\Debug\net10.0\Containe.97AF5CB6.Up2Date
