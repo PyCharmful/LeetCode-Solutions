@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\15. 3Sum\\3Sum.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\15. 3Sum\\3Sum.csproj",
       "projectName": "3Sum",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\15. 3Sum\\3Sum.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\15. 3Sum\\3Sum.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\15. 3Sum\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\15. 3Sum\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

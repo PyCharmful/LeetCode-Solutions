@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\42. Trapping Rain Water\\Trapping Rain Water\\Trapping Rain Water.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\42. Trapping Rain Water\\Trapping Rain Water\\Trapping Rain Water.csproj",
       "projectName": "Trapping Rain Water",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\42. Trapping Rain Water\\Trapping Rain Water\\Trapping Rain Water.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\42. Trapping Rain Water\\Trapping Rain Water\\Trapping Rain Water.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\42. Trapping Rain Water\\Trapping Rain Water\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\42. Trapping Rain Water\\Trapping Rain Water\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\18. 4Sum\\4Sum.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\18. 4Sum\\4Sum.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\18. 4Sum\\4Sum.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\18. 4Sum\\4Sum.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\18. 4Sum\\4Sum.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\18. 4Sum\\4Sum.csproj",
         "projectName": "4Sum",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\18. 4Sum\\4Sum.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\18. 4Sum\\4Sum.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\18. 4Sum\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\18. 4Sum\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj",
         "projectName": "Top K Frequent",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\Top K Frequent.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\347. Top K Frequent Elements\\Top K Frequent\\Top K Frequent\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

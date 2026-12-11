@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj",
         "projectName": "Zigzag",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\6. Zigzag conversion\\Zigzag\\Zigzag\\Zigzag.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\6. Zigzag conversion\\Zigzag\\Zigzag\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\6. Zigzag conversion\\Zigzag\\Zigzag\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

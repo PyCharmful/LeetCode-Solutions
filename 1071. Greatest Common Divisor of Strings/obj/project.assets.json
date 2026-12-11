@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\1071. Greatest Common Divisor of Strings\\String Divide.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1071. Greatest Common Divisor of Strings\\String Divide.csproj",
       "projectName": "String Divide",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\1071. Greatest Common Divisor of Strings\\String Divide.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1071. Greatest Common Divisor of Strings\\String Divide.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\1071. Greatest Common Divisor of Strings\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1071. Greatest Common Divisor of Strings\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

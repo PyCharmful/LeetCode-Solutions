@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\443. String Compression\\443. String Compression.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\443. String Compression\\443. String Compression.csproj",
       "projectName": "443. String Compression",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\443. String Compression\\443. String Compression.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\443. String Compression\\443. String Compression.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\443. String Compression\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\443. String Compression\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

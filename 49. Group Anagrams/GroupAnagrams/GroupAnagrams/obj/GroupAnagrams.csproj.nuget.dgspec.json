@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj",
         "projectName": "GroupAnagrams",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\GroupAnagrams.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\49. Group Anagrams\\GroupAnagrams\\GroupAnagrams\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,0 +1,15 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\bin\Debug\net10.0\283. Move Zeroes.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\bin\Debug\net10.0\283. Move Zeroes.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\bin\Debug\net10.0\283. Move Zeroes.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\bin\Debug\net10.0\283. Move Zeroes.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\bin\Debug\net10.0\283. Move Zeroes.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\refint\283. Move Zeroes.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\283. Move Zeroes.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\283. Move Zeroes\283. Move Zeroes\obj\Debug\net10.0\ref\283. Move Zeroes.dll

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\605. Can Place Flowers\\CanPlaceFlowers.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\605. Can Place Flowers\\CanPlaceFlowers.csproj",
       "projectName": "CanPlaceFlowers",
-      "projectPath": "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\605. Can Place Flowers\\CanPlaceFlowers.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\605. Can Place Flowers\\CanPlaceFlowers.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\605. Can Place Flowers\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\605. Can Place Flowers\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

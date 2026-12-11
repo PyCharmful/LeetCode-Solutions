@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\334. Increasing Triplete Subsequences\\Increasing Triplete Subsequences.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\334. Increasing Triplete Subsequences\\Increasing Triplete Subsequences.csproj",
       "projectName": "Increasing Triplete Subsequences",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\334. Increasing Triplete Subsequences\\Increasing Triplete Subsequences.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\334. Increasing Triplete Subsequences\\Increasing Triplete Subsequences.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\334. Increasing Triplete Subsequences\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\334. Increasing Triplete Subsequences\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

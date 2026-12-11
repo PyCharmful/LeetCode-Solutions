@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\26. Remove Duplicates from Sorted Array\\Remove Dub\\Remove Dub.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\26. Remove Duplicates from Sorted Array\\Remove Dub\\Remove Dub.csproj",
       "projectName": "Remove Dub",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\26. Remove Duplicates from Sorted Array\\Remove Dub\\Remove Dub.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\26. Remove Duplicates from Sorted Array\\Remove Dub\\Remove Dub.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\26. Remove Duplicates from Sorted Array\\Remove Dub\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\26. Remove Duplicates from Sorted Array\\Remove Dub\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

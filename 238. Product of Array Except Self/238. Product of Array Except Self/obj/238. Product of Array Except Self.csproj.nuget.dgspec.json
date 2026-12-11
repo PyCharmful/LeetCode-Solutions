@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj",
         "projectName": "238. Product of Array Except Self",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\238. Product of Array Except Self\\238. Product of Array Except Self\\238. Product of Array Except Self.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\238. Product of Array Except Self\\238. Product of Array Except Self\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\238. Product of Array Except Self\\238. Product of Array Except Self\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

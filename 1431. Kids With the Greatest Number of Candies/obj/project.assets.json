@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\1431. Kids With the Greatest Number of Candies\\KidsGreatestCandies.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1431. Kids With the Greatest Number of Candies\\KidsGreatestCandies.csproj",
       "projectName": "KidsGreatestCandies",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\1431. Kids With the Greatest Number of Candies\\KidsGreatestCandies.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1431. Kids With the Greatest Number of Candies\\KidsGreatestCandies.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\1431. Kids With the Greatest Number of Candies\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1431. Kids With the Greatest Number of Candies\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\125. Valid Palindrome\\ValidPalindrome\\ValidPalindrome.csproj",
+      "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\125. Valid Palindrome\\ValidPalindrome\\ValidPalindrome.csproj",
       "projectName": "ValidPalindrome",
-      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\125. Valid Palindrome\\ValidPalindrome\\ValidPalindrome.csproj",
+      "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\125. Valid Palindrome\\ValidPalindrome\\ValidPalindrome.csproj",
       "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\125. Valid Palindrome\\ValidPalindrome\\obj\\",
+      "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\125. Valid Palindrome\\ValidPalindrome\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj",
         "projectName": "151. Reverse Words in A String",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\151. Reverse Words in A String\\151. Reverse Words in A String\\151. Reverse Words in A String.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\151. Reverse Words in A String\\151. Reverse Words in A String\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\151. Reverse Words in A String\\151. Reverse Words in A String\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

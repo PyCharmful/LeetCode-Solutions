@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj",
         "projectName": "ContainerWater",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\11. Container With Most Water\\ContainerWater\\ContainerWater\\ContainerWater.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\11. Container With Most Water\\ContainerWater\\ContainerWater\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\11. Container With Most Water\\ContainerWater\\ContainerWater\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

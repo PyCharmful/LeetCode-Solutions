@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj",
         "projectName": "345. Reverse Vowels of A String",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\345. Reverse Vowels of A String\\345. Reverse Vowels of A String\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

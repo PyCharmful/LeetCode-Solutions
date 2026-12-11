@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj": {}
   },
   "projects": {
-    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj",
         "projectName": "sum 2 numbers",
-        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\sum 2 numbers.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\3. Longest Substring Without Repeating Characters\\sum 2 numbers\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
