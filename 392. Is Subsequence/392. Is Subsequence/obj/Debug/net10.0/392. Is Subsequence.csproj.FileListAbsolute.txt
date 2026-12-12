@@ -1,0 +1,15 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\bin\Debug\net10.0\392. Is Subsequence.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\bin\Debug\net10.0\392. Is Subsequence.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\bin\Debug\net10.0\392. Is Subsequence.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\bin\Debug\net10.0\392. Is Subsequence.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\bin\Debug\net10.0\392. Is Subsequence.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\refint\392. Is Subsequence.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\392. Is Subsequence.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\392. Is Subsequence\392. Is Subsequence\obj\Debug\net10.0\ref\392. Is Subsequence.dll

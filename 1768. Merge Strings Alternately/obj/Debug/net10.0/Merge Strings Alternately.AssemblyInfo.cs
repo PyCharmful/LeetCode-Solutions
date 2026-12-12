@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Merge Strings Alternately")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74fe3eb57b43e1fe9d2a73eb7bbc179d045ea5dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Merge Strings Alternately")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Merge Strings Alternately")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

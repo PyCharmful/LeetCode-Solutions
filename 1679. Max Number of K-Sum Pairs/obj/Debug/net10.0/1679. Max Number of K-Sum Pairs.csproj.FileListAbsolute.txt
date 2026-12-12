@@ -1,0 +1,17 @@
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\bin\Debug\net10.0\1679. Max Number of K-Sum Pairs.exe
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\bin\Debug\net10.0\1679. Max Number of K-Sum Pairs.deps.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\bin\Debug\net10.0\1679. Max Number of K-Sum Pairs.runtimeconfig.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\bin\Debug\net10.0\1679. Max Number of K-Sum Pairs.runtimeconfig.dev.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\bin\Debug\net10.0\1679. Max Number of K-Sum Pairs.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\bin\Debug\net10.0\1679. Max Number of K-Sum Pairs.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.GeneratedMSBuildEditorConfig.editorconfig
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.AssemblyInfoInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.AssemblyInfo.cs
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.csproj.CoreCompileInputs.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.sourcelink.json
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\refint\1679. Max Number of K-Sum Pairs.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.pdb
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Max Number of K-Sum Pairs.genruntimeconfig.cache
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\ref\1679. Max Number of K-Sum Pairs.dll
+d:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1679. Max Number of K-Sum Pairs\obj\Debug\net10.0\1679. Ma.06E50DD1.Up2Date
