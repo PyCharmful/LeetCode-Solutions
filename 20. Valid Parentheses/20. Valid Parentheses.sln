@@ -1,0 +1,22 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "20. Valid Parentheses", "20. Valid Parentheses.csproj", "{CBAF2F06-6178-4F02-F3E3-562B0A0118AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBAF2F06-6178-4F02-F3E3-562B0A0118AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBAF2F06-6178-4F02-F3E3-562B0A0118AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBAF2F06-6178-4F02-F3E3-562B0A0118AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBAF2F06-6178-4F02-F3E3-562B0A0118AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

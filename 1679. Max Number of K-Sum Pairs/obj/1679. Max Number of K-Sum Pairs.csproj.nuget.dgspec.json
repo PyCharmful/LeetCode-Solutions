@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj": {}
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj": {}
   },
   "projects": {
-    "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj": {
+    "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj",
+        "projectUniqueName": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj",
         "projectName": "1679. Max Number of K-Sum Pairs",
-        "projectPath": "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj",
+        "projectPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\1679. Max Number of K-Sum Pairs.csproj",
         "packagesPath": "C:\\Users\\konst\\.nuget\\packages\\",
-        "outputPath": "d:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\obj\\",
+        "outputPath": "D:\\Программирование\\ОБУЧЕНИЕ\\LeetCode Solutions\\1679. Max Number of K-Sum Pairs\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\konst\\AppData\\Roaming\\NuGet\\NuGet.Config"

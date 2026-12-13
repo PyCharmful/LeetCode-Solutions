@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ValidPalindrome")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74fe3eb57b43e1fe9d2a73eb7bbc179d045ea5dc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2de65874acb080d187dbb3e778778a1df061441b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ValidPalindrome")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ValidPalindrome")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
