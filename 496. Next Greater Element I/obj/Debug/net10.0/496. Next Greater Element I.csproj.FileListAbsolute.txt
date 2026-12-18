@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\bin\Debug\net10.0\496. Next Greater Element I.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\bin\Debug\net10.0\496. Next Greater Element I.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\bin\Debug\net10.0\496. Next Greater Element I.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\bin\Debug\net10.0\496. Next Greater Element I.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\bin\Debug\net10.0\496. Next Greater Element I.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\bin\Debug\net10.0\496. Next Greater Element I.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\refint\496. Next Greater Element I.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Next Greater Element I.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\ref\496. Next Greater Element I.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\496. Next Greater Element I\obj\Debug\net10.0\496. Nex.4F7C6CD7.Up2Date

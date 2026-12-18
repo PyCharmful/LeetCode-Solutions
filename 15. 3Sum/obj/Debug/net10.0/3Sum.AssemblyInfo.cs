@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("3Sum")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2de65874acb080d187dbb3e778778a1df061441b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2818e866b345bd9e0f2cd7efc45fb02053d57940")]
 [assembly: System.Reflection.AssemblyProductAttribute("3Sum")]
 [assembly: System.Reflection.AssemblyTitleAttribute("3Sum")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
