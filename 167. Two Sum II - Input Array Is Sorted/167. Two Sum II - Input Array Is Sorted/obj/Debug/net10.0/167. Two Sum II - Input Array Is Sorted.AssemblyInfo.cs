@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("167. Two Sum II - Input Array Is Sorted")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78b8f87ce580efc2e60aa5c1589b3d4e52bac73f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+345600f8ffa15a541e19cfe789db65bd855df13b")]
 [assembly: System.Reflection.AssemblyProductAttribute("167. Two Sum II - Input Array Is Sorted")]
 [assembly: System.Reflection.AssemblyTitleAttribute("167. Two Sum II - Input Array Is Sorted")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

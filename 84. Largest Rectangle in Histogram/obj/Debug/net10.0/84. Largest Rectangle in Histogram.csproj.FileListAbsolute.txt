@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\bin\Debug\net10.0\84. Largest Rectangle in Histogram.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\bin\Debug\net10.0\84. Largest Rectangle in Histogram.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\bin\Debug\net10.0\84. Largest Rectangle in Histogram.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\bin\Debug\net10.0\84. Largest Rectangle in Histogram.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\bin\Debug\net10.0\84. Largest Rectangle in Histogram.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\bin\Debug\net10.0\84. Largest Rectangle in Histogram.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\refint\84. Largest Rectangle in Histogram.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Largest Rectangle in Histogram.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\ref\84. Largest Rectangle in Histogram.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\84. Largest Rectangle in Histogram\obj\Debug\net10.0\84. Larg.3FA8BCD4.Up2Date

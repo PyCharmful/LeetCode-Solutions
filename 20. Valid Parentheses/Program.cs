@@ -1,33 +1,26 @@
 ﻿using static System.Console;
 
-string s = "()";
+string s = "(]";
 var sol = new Solution();
 WriteLine(sol.IsValid(s));
 public class Solution {
     public bool IsValid(string s) {
-        var stringToStack = new Stack<char>();
+    var stack = new Stack<char>();
         var dict = new Dictionary<char, char>
         {
             [')'] = '(',
-            ['}'] = '{',
             [']'] = '[',
+            ['}'] = '{',
         };
-        foreach(char i in s)
+        foreach(char c in s)
         {
-            if (dict.ContainsKey(i))
+            if(stack.Count > 0 && dict.ContainsKey(c) && dict[c] == stack.Peek())
             {
-                if ( stringToStack.Count == 0 || 
-                    stringToStack.Peek() != dict[i] )
-                {
-                    return false;
-                }
-                stringToStack.Pop();
+                stack.Pop();
+                continue;
             }
-            else
-            {
-                stringToStack.Push(i);
-            }
+            stack.Push(c);
         }
-        return stringToStack.Count == 0;
+        return stack.Count == 0;
     }
 }

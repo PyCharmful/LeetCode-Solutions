@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "84. Largest Rectangle in Histogram/1.0.0": {
+        "runtime": {
+          "84. Largest Rectangle in Histogram.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "84. Largest Rectangle in Histogram/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
