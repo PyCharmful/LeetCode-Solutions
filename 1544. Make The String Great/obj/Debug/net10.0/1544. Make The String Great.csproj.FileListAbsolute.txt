@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\bin\Debug\net10.0\1544. Make The String Great.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\bin\Debug\net10.0\1544. Make The String Great.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\bin\Debug\net10.0\1544. Make The String Great.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\bin\Debug\net10.0\1544. Make The String Great.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\bin\Debug\net10.0\1544. Make The String Great.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\bin\Debug\net10.0\1544. Make The String Great.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\refint\1544. Make The String Great.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Make The String Great.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\ref\1544. Make The String Great.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\1544. Make The String Great\obj\Debug\net10.0\1544. Ma.8080225A.Up2Date
