@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\bin\Debug\net10.0\844. Backspace String Compare.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\bin\Debug\net10.0\844. Backspace String Compare.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\bin\Debug\net10.0\844. Backspace String Compare.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\bin\Debug\net10.0\844. Backspace String Compare.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\bin\Debug\net10.0\844. Backspace String Compare.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\bin\Debug\net10.0\844. Backspace String Compare.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\refint\844. Backspace String Compare.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Backspace String Compare.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\ref\844. Backspace String Compare.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\844. Backspace String Compare\obj\Debug\net10.0\844. Bac.26692FA1.Up2Date

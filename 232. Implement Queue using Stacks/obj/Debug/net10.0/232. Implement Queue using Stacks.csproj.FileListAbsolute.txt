@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\bin\Debug\net10.0\232. Implement Queue using Stacks.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\bin\Debug\net10.0\232. Implement Queue using Stacks.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\bin\Debug\net10.0\232. Implement Queue using Stacks.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\bin\Debug\net10.0\232. Implement Queue using Stacks.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\bin\Debug\net10.0\232. Implement Queue using Stacks.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\bin\Debug\net10.0\232. Implement Queue using Stacks.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\refint\232. Implement Queue using Stacks.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Implement Queue using Stacks.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\ref\232. Implement Queue using Stacks.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\232. Implement Queue using Stacks\obj\Debug\net10.0\232. Imp.01EE2F4B.Up2Date

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("1544. Make The String Great")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+029913c912e9fd544af8b7a54fe2f3dc29779a9f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b1946aee96a2c552f9d58f47e49b1cd3ea37874")]
 [assembly: System.Reflection.AssemblyProductAttribute("1544. Make The String Great")]
 [assembly: System.Reflection.AssemblyTitleAttribute("1544. Make The String Great")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

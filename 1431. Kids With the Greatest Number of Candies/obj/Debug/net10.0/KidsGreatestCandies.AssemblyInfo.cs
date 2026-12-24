@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KidsGreatestCandies")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+345600f8ffa15a541e19cfe789db65bd855df13b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b1946aee96a2c552f9d58f47e49b1cd3ea37874")]
 [assembly: System.Reflection.AssemblyProductAttribute("KidsGreatestCandies")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KidsGreatestCandies")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

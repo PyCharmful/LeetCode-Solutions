@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "232. Implement Queue using Stacks/1.0.0": {
+        "runtime": {
+          "232. Implement Queue using Stacks.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "232. Implement Queue using Stacks/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
