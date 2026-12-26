@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("155. Min Stack")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b1946aee96a2c552f9d58f47e49b1cd3ea37874")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85c99b098f07c7d618c9399a6de33d40e32f9fb8")]
 [assembly: System.Reflection.AssemblyProductAttribute("155. Min Stack")]
 [assembly: System.Reflection.AssemblyTitleAttribute("155. Min Stack")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
