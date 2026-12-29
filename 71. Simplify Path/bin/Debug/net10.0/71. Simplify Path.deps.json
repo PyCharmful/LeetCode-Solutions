@@ -6,15 +6,15 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "496. Next Greater Element I/1.0.0": {
+      "71. Simplify Path/1.0.0": {
         "runtime": {
-          "496. Next Greater Element I.dll": {}
+          "71. Simplify Path.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "496. Next Greater Element I/1.0.0": {
+    "71. Simplify Path/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\bin\Debug\net10.0\71. Simplify Path.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\bin\Debug\net10.0\71. Simplify Path.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\bin\Debug\net10.0\71. Simplify Path.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\bin\Debug\net10.0\71. Simplify Path.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\bin\Debug\net10.0\71. Simplify Path.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\bin\Debug\net10.0\71. Simplify Path.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\refint\71. Simplify Path.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simplify Path.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\ref\71. Simplify Path.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\71. Simplify Path\obj\Debug\net10.0\71. Simp.0959394D.Up2Date

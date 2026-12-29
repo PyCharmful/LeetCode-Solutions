@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ContainerWater")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85c99b098f07c7d618c9399a6de33d40e32f9fb8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a3a75bafc74d86736a6f158795c2bf8cb117e29")]
 [assembly: System.Reflection.AssemblyProductAttribute("ContainerWater")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ContainerWater")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

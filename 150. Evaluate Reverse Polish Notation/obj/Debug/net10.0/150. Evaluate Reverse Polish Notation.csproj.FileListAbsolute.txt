@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\bin\Debug\net10.0\150. Evaluate Reverse Polish Notation.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\bin\Debug\net10.0\150. Evaluate Reverse Polish Notation.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\bin\Debug\net10.0\150. Evaluate Reverse Polish Notation.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\bin\Debug\net10.0\150. Evaluate Reverse Polish Notation.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\bin\Debug\net10.0\150. Evaluate Reverse Polish Notation.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\bin\Debug\net10.0\150. Evaluate Reverse Polish Notation.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\refint\150. Evaluate Reverse Polish Notation.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Evaluate Reverse Polish Notation.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\ref\150. Evaluate Reverse Polish Notation.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\150. Evaluate Reverse Polish Notation\obj\Debug\net10.0\150. Eva.7C34F265.Up2Date
