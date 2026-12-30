@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\bin\Debug\net10.0\394. Decode String.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\bin\Debug\net10.0\394. Decode String.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\bin\Debug\net10.0\394. Decode String.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\bin\Debug\net10.0\394. Decode String.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\bin\Debug\net10.0\394. Decode String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\bin\Debug\net10.0\394. Decode String.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\refint\394. Decode String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Decode String.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\ref\394. Decode String.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\394. Decode String\obj\Debug\net10.0\394. Dec.669F6C77.Up2Date
