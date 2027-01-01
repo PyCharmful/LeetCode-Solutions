@@ -1,0 +1,17 @@
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.AssemblyInfoInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.AssemblyInfo.cs
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.csproj.CoreCompileInputs.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.sourcelink.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\bin\Debug\net10.0\735. Asteroid Collision.exe
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\bin\Debug\net10.0\735. Asteroid Collision.deps.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\bin\Debug\net10.0\735. Asteroid Collision.runtimeconfig.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\bin\Debug\net10.0\735. Asteroid Collision.runtimeconfig.dev.json
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\bin\Debug\net10.0\735. Asteroid Collision.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\bin\Debug\net10.0\735. Asteroid Collision.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\refint\735. Asteroid Collision.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.pdb
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Asteroid Collision.genruntimeconfig.cache
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\ref\735. Asteroid Collision.dll
+D:\Программирование\ОБУЧЕНИЕ\LeetCode Solutions\735. Asteroid Collision\obj\Debug\net10.0\735. Ast.118ED810.Up2Date
